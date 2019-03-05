@@ -3,4 +3,4 @@
     * [Réduire / Développer une expression](https://github.com/Askigh/Mask/wiki/Réduire-%5C-Développer-une-expression)
     * [Calculer des images d'une fonction](https://github.com/Askigh/Mask/wiki/Calculer-des-images-d'une-fonction)
     * [Résoudre un système d'équations](https://github.com/Askigh/Mask/wiki/Résoudre-un-système-d'équations)
-    * [Dériver un polynôme]()
+    * [Dériver un polynôme](https://github.com/Askigh/Mask/wiki/Dériver-un-polynôme)
