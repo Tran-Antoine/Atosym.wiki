@@ -18,4 +18,15 @@ Exemples d'application :
 
 ```java
 package test;
-import
+import net.akami.mask.math.*;
+
+public class MainTester {
+
+    public static void main(String... args) {
+        MaskExpression exp = new MaskExpression("x^2 + 3x - 6");
+        MaskOperator op = MaskOperator.begin();
+        String result = op.differentiate(exp, MaskExpression.TEMP, 'x', true).asExpression();
+        System.out.println(result);
+    }
+}
+```
