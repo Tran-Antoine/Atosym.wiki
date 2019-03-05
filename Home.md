@@ -1,5 +1,4 @@
 - :fr:
-
     * [Débuter](https://github.com/Askigh/Mask/wiki/Débuter)
     * [Réduire / Développer une expression](https://github.com/Askigh/Mask/wiki/Réduire-%5C-Développer-une-expression)
     * [Calculer des images d'une fonction](https://github.com/Askigh/Mask/wiki/Calculer-des-images-d'une-fonction)
@@ -8,10 +7,10 @@
     
     * Autres
         * [ExpressionUtils](https://github.com/Askigh/Mask/wiki/ExpressionUtils)
+        * [MathUtils](https://github.com/Askigh/Mask/wiki/MathUtils)
 ***
 
-- :us: _(not written yet)_
-
+- :us:
     * [Getting started]()
     * [Reduce / Expand an expression]()
     * [Solve a system of equations]()
