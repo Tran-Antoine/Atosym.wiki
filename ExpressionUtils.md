@@ -1,4 +1,4 @@
-`ExpressionUtils` est une classe **énormément utilisée par la librairie elle-même**, mais qui peut également se révéler utile **lors de l'ajout de différentes features par l'utilisateur.**
+[ExpressionUtils](https://github.com/Askigh/Mask/blob/master/src/main/java/net/akami/mask/utils/ExpressionUtils.java) est une classe **énormément utilisée par la librairie elle-même**, mais qui peut également se révéler utile **lors de l'ajout de différentes features par l'utilisateur.**
 
 Voici les différentes fonctions qu'elle possède : 
 
