@@ -8,7 +8,7 @@ Pour effectuer des opérations avec un object de type `MaskExpression`, la class
 * Un objet `MaskExpression`, objet sur lequel l'opérateur va se baser (= _in_)
 * Un objet `MaskExpression`, objet dans lequel le résultat sera écrit (= _out_)
 * Un boolean, qui définit si `out` sera utilisé comme prochain `in` par défaut, lors du prochain calcul. Utile uniquement pour l'enchaînement de calculs. Par exemple, pour calculer la dérivée seconde d'un polynôme, le boolean doit être à `true`: c'est le résultat de la dérivée qui doit être dérivé à nouveau. Définir le boolean à `false` dériverait le polynôme une première fois, puis dériverait à nouveau ce même polynôme de départ.
-Un autre exemple est le calcul d'images d'une fonction. Le boolean doit être à false, pour qu'une fois une première image calculée, la deuxième image soit calculée à partir de la fonction de départ, et non du résultat du premier calcul d'image.
+Un autre exemple est le calcul d'images d'une fonction. Le boolean doit être à `false`, pour qu'une fois une première image calculée, la deuxième image soit calculée à partir de la fonction de départ, et non du résultat du premier calcul d'image.
 
 > Note : Si la méthode begin(MaskExpression) est utilisée, les paramètres `in` et `out` pourront être ignorés, le mask spécifié dans l'appel de la méthode sera utilisé comme `in` et `out`. Le boolean n'a donc aucune importance.
 
