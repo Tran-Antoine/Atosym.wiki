@@ -9,7 +9,7 @@ Pour effectuer des opérations avec un object de type `MaskExpression`, la class
 * Un objet `MaskExpression`, objet dans lequel le résultat sera écrit (= _out_)
 * Un boolean, qui définit si `out` sera utilisé comme prochain `in` par défaut, lors du prochain calcul.
 
-Note : Si la méthode begin(MaskExpression) est utilisée, les paramètres `in` et `out` pourront être ignorés, le mask spécifié dans l'appel de la méthode sera utilisé comme `in` et `out`. Le boolean n'a donc aucune importance.
+> Note : Si la méthode begin(MaskExpression) est utilisée, les paramètres `in` et `out` pourront être ignorés, le mask spécifié dans l'appel de la méthode sera utilisé comme `in` et `out`. Le boolean n'a donc aucune importance.
 
 Voici un exemple (pseudo code) : 
 ```java
@@ -44,3 +44,5 @@ public class MainTester {
         }
     }
 }
+```
+> Note : Dans la suite du wiki, le terme `Mask` tout court peut être utilisé. Il s'agit bien d'un abus de langage pour dire `MaskExpression`
