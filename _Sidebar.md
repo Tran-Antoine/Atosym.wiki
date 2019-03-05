@@ -6,7 +6,7 @@
     * [Dériver un polynôme](https://github.com/Askigh/Mask/wiki/Dériver-un-polynôme)
     
     * Autres
-        * [ExpressionUtils]()
+        * [ExpressionUtils](https://github.com/Askigh/Mask/wiki/ExpressionUtils)
 ***
 
 - :us:
