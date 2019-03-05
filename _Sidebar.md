@@ -7,6 +7,7 @@
     
     * Autres
         * [ExpressionUtils](https://github.com/Askigh/Mask/wiki/ExpressionUtils)
+        * [MathUtils](https://github.com/Askigh/Mask/wiki/MathUtils)
 ***
 
 - :us:
