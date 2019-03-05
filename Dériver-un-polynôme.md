@@ -1,1 +1,1 @@
-<à compléter>
+Comme le calcul de la dérivée d'un polynôme nécessite un polynôme de départ, et un endroit où stocker le résultat, `MaskOperator` est l'outil parfait
