@@ -11,3 +11,11 @@ alors que
 
 f(x)' = a
 ```
+
+Exemples d'application : 
+
+1) Calcul de la dérivée d'un polynôme
+
+```java
+package test;
+import
