@@ -24,8 +24,27 @@ public class MainTester {
 
     public static void main(String... args) {
         MaskExpression exp = new MaskExpression("x^2 + 3x - 6");
+        MaskOperator op = MaskOperator.begin(exp);
+        // inutile de spécifier in et out, car begin() a été appelé avec "exp" comme mask par défaut
+        String result = op.differentiate('x').asExpression();
+        System.out.println(result);
+    }
+}
+```
+
+2) Calcul de la dérivée seconde d'un polynôme
+```java
+package test;
+import net.akami.mask.math.*;
+
+public class MainTester {
+
+    public static void main(String... args) {
+        MaskExpression exp = new MaskExpression("x^2 + 3x - 6");
         MaskOperator op = MaskOperator.begin();
-        String result = op.differentiate(exp, MaskExpression.TEMP, 'x', true).asExpression();
+        String result = op.differentiate('x')
+                          .differentiate('x')
+                          .asExpression();
         System.out.println(result);
     }
 }
