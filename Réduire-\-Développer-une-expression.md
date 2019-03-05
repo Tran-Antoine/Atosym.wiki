@@ -18,3 +18,4 @@ public class MainTester {
 ```
 Output : 8x+y+9
 ```
+### Deuxième option : Utiliser `MaskOperator`
