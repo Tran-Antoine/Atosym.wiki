@@ -8,7 +8,7 @@ BiMask line = new BiMask(new MaskExpression("x+3"), new MaskExpression("2x"));
 ```
 
 Afin d'éviter un code trop verbeux pour la résolution d'un système à plusieurs équations, `EquationSolver` possède une méthode `build` qui s'utilise comme ceci : 
-```
+```java
 List<BiMask> lines = EquationSolver.build("x+y+z=6", "x+2y+2z=11", "x+3y+z=10");
 // remplace le code ci-dessous : 
 BiMask l1= new BiMask(new MaskExpression("x+y+z"), new MaskExpression("6"));
