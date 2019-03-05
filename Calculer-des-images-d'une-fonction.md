@@ -17,7 +17,7 @@ public class MainTester {
     public static void main(String... args) {
         MaskExpression exp = new MaskExpression("x^2 + 3x - 6");
         MaskOperator op = MaskOperator.begin();
-        int result = op.imageFor(op, MaskExpression.TEMP, true, "3").asInt();
+        int result = op.imageFor(exp, MaskExpression.TEMP, true, "3").asInt();
         System.out.println(result);
     }
 }
