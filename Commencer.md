@@ -21,5 +21,5 @@ MaskOperator.faireUneOperation(exp, vide, false);
  
 ```
 
-Pour des exemples concrets, référez vous aux autres pages du wiki qui traitent des calculs spécifiques.
+> Pour des exemples concrets, référez vous aux autres pages du wiki qui traitent des calculs spécifiques.
 
