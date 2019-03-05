@@ -1,5 +1,3 @@
-Welcome to the Mask wiki !
+# Welcome to the Mask wiki !
 
-:fr: : [ici]()
-
-:us: : [here]()
+Look at the side bar for further information
