@@ -19,9 +19,28 @@ MaskExpression vide = new MaskExpression();
 /* écrit le résultat de l'opération faite à partir de `4x+5` dans `empty`. Comme le boolean est sur `false`, le prochain
    calcul sera fait à partir de `exp` (si la valeur `in` est laissée pour vide). S'il était sur `true`, le prochain calcul
    aurait été fait à partir du résultat du premier calcul */
-MaskOperator.faireUneOperation(exp, vide, false); 
+MaskOperator.begin().faireUneOperation(exp, vide, false); 
  
 ```
 
 > Pour des exemples concrets, référez vous aux autres pages du wiki qui traitent des calculs spécifiques.
 
+Il peut arriver qu'un calcul doit être fait, et que le mask spécifié dans `out` est inutile, car seul le résultat du calcul est voulu. On pourrait donc simplement créer un objet `out` à chaque calcul et ne jamais l'utiliser. En revanche, cela peut causer des pertes de performances remarquables. Pour éviter cela, `MaskExpression` contient une variable de type `MaskExpression` dite `temporaire`, qui est supposée "subir" les calculs, pour pouvoir ensuite appeler une autre opération sans retenir le mask. Voici un exemple d'utilisation de la variable temporaire : 
+```java
+package test;
+import net.akami.mask.math.*;
+
+public class MainTester {
+
+    public static void main(String... args) {
+        // On cherche à calculer des images de cette fonction, de x=0 à x=50
+        MaskExpression courbe = new MaskExpression("x^2 -6x -4");
+        MaskOperator op = MaskOperator.begin();
+        for(int i = 0; i <= 50; i++) {
+            op.imageFor(courbe, MaskExpression.TEMP, false, r -> System.out.println(op.asInt(r)), String.valueOf(i));
+            /* Est l'équivalent de : 
+            op.imageFor(courbe, MaskExpression.TEMP, false, String.valueOf(i));
+            System.out.println(op.asInt(MaskExpression.TEMP)); */
+        }
+    }
+}
