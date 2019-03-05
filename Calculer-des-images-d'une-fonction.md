@@ -1,4 +1,4 @@
-Pour calculer l'image d'une fonction (exprimée comme un `MaskExpression`), il faut passer par l'opérateur.
+**Pour calculer l'image d'une fonction (exprimée comme un `MaskExpression`), il faut passer par l'opérateur.**
 
 La méthode `imageFor()` prend en paramètre (en plus des paramèters habituels) : 
 - Un tableau de String, correspondant aux valeurs à remplacer dans l'ordre
