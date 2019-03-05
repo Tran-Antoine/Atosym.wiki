@@ -4,6 +4,11 @@
     * [Calculer des images d'une fonction](https://github.com/Askigh/Mask/wiki/Calculer-des-images-d'une-fonction)
     * [Résoudre un système d'équations](https://github.com/Askigh/Mask/wiki/Résoudre-un-système-d'équations)
     * [Dériver un polynôme](https://github.com/Askigh/Mask/wiki/Dériver-un-polynôme)
+    
+    * Autres
+        * [ExpressionUtils]()
+***
+
 - :us:
     * [Getting started]()
     * [Reduce / Expand an expression]()
