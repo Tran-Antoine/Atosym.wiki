@@ -9,7 +9,7 @@
         * [ExpressionUtils](https://github.com/Askigh/Mask/wiki/ExpressionUtils)
 ***
 
-- :us:
+- :us: (not written yet)
     * [Getting started]()
     * [Reduce / Expand an expression]()
     * [Solve a system of equations]()
