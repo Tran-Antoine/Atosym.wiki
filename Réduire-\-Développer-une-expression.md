@@ -38,4 +38,4 @@ public class MainTester {
 ```
 Output : 8x+y+9
 ```
-`aReduire` et `vide` sont donc les deux `MaskExpression` concernés. On effectue l'opération `reduce`, en partant de `aReduire` et en écrivant le résultat dans `vide`. Ensuite, le boolean mis à `true` indique que le prochain calcul sera effectué à partir du résultat de l'opération, en l'occurence `8x+y+9`. Puis, on effectue l'opération `asExpression` qui convertir donc la valeur de `vide` (8x+y+9) en chaîne de caractère.
+Les variables `aReduire` et `vide` sont donc les deux `MaskExpression` concernés. On effectue l'opération `reduce`, en partant de `aReduire` et en écrivant le résultat dans `vide`. Ensuite, le boolean mis à `true` indique que le prochain calcul sera effectué à partir du résultat de l'opération, en l'occurence `8x+y+9`. Puis, on effectue l'opération `asExpression` qui convertir donc la valeur de `vide` (8x+y+9) en chaîne de caractère.
