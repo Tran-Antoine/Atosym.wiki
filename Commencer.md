@@ -4,10 +4,12 @@ L'objet courant de la librairie est `MaskExpression`. Il s'agit d'une classe mua
 - une expression mathématique sous forme de chaîne de caractères (String)
 - les variables de l'expression sous forme de tableau de caractères (char[])
 
-Pour effectuer des opérations avec un object de type `MaskExpression`, la classe `MaskOperator` sera nécessaire. Pour chaque calcul, l'opérateur aura besoin de : 
+Pour effectuer des opérations avec un object de type `MaskExpression`, la classe `MaskOperator` sera nécessaire. L'opérateur se récupère avec la méthode statique `begin()` ou `begin(MaskExpression)`. Pour chaque calcul, l'opérateur aura besoin de : 
 * Un objet `MaskExpression`, objet sur lequel l'opérateur va se baser (= _in_)
 * Un objet `MaskExpression`, objet dans lequel le résultat sera écrit (= _out_)
 * Un boolean, qui définit si `out` sera utilisé comme prochain `in` par défaut, lors du prochain calcul.
+
+Note : Si la méthode begin(MaskExpression) est utilisée, les paramètres `in` et `out` pourront être ignorés, le mask spécifié dans l'appel de la méthode sera utilisé comme `in` et `out`. Le boolean n'a donc aucune importance.
 
 Voici un exemple (pseudo code) : 
 ```java
