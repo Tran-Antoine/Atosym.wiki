@@ -1,6 +1,6 @@
 - :fr:
     * [Commencer](https://github.com/Askigh/Mask/wiki/Commencer)
-    * [Réduire / Développer une expression]()
+    * [Réduire / Développer une expression](https://github.com/Askigh/Mask/wiki/Réduire-%5C-Développer-une-expression)
     * [Calculer des images d'une fonction]()
     * [Résoudre un système d'équations]()
     * [Dériver un polynôme]()
