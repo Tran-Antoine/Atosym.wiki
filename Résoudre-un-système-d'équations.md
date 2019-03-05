@@ -1,1 +1,1 @@
-<à compléter>
+Lorsqu'il s'agit de résoudre un système d'équations, l'opérateur ne suffit plus. En effet, la résolution d'équation est un calcul qui prend en entrée **au moins deux** `Mask`s, et le résultat ne peut pas être stocké dans un `Mask`, vu qu'il s'agit d'une liste de valeurs (chacune correspondant à la solution d'une variable).
