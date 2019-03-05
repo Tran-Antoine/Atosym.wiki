@@ -6,7 +6,7 @@
 ### Première option : utiliser `ReducerFactory`
 ```java
 package test;
-import package net.akami.mask.utils.ReducerFactory;
+import net.akami.mask.utils.ReducerFactory;
 
 public class MainTester {
 
