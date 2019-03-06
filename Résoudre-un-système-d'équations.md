@@ -18,7 +18,12 @@ BiMask l2 = new BiMask(new MaskExpression("x+2y+2z"), new MaskExpression("11"));
 BiMask l3 = new BiMask(new MaskExpression("x+3y+z"), new MaskExpression("10"));
 List<BiMask> lines = Arrays.asList(l1, l2, l3);
 ```
-
+Donc, pour résoudre cette équation, il suffit d'appeler la méthode `solve`.
+```java
+String[] solutions = EquationSolver.solve(lines);
+for(String solution : solutions)
+    System.out.println(solution);
+```
 La méthode `solve` retourne un tableau de chaînes de caractères. Si les solutions sont `x=1`, `y=2` et `z=3`, `solve` renverra
 ```java
 ["1", "2", "3"]
