@@ -4,11 +4,11 @@ La méthode qui permet ce calcul s'appelle `differentiate`. En plus des trois pa
 
 Si le polynôme est ax,
 ```
-f(a)' est ultra proche de x 
+f(a)' = x 
 
 alors que
 
-f(x)' est ultra proche de a
+f(x)' = a
 ```
 
 Exemples d'application : 
