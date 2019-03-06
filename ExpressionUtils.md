@@ -8,7 +8,7 @@ Voici les différentes fonctions qu'elle possède :
 - `toVariables` prend un monôme sous forme de `String` en paramètre, et renvoie la partie littérale du monôme.
     - Exemple : 3.5xy^3 -> xy^3
 
-- `groupAfter` prend un index i sous forme d'`int` et une expression sous forme de `String`, puis renvoie le "groupe de calcul" présent après l'index
+- `groupAfter` prend un index i sous forme d'`int` et une expression sous forme de `String` en paramètre, puis renvoie le "groupe de calcul" présent après l'index
     - Exemple 1 : 3^24, i=1 -> 24
     - Exemple 2 : 3*(12^4+5), i=1 -> (12^4+5)
 
