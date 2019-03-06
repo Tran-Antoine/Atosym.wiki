@@ -1,6 +1,6 @@
 Lorsqu'il s'agit de résoudre un système d'équations, l'opérateur ne suffit plus. En effet, la résolution d'équation est un calcul qui prend en entrée **au moins deux** `Mask`s, et le résultat ne peut pas être stocké dans un `Mask`, vu qu'il s'agit d'une liste de valeurs (chacune correspondant à la solution d'une variable).
 
-L'objet à utiliser pour ce calcul est `EquationSolver`. Sa méthode `static` `solve`, qui permet, comme son nom l'indique, de résoudre un système d'équations, prend une liste de `BiMask` comme argument. Un `BiMask` n'est autre qu'une combinaison de deux `Mask`s. Dans le cas de la résolution d'équations, un `BiMask` est une égalité entre les deux `Mask`s qui le composent.
+L'objet à utiliser pour ce calcul est `EquationSolver`. Sa méthode statique `solve`, qui permet (comme son nom l'indique) de résoudre un système d'équations, prend une liste de `BiMask` comme argument. Un `BiMask` n'est autre qu'une combinaison de deux `Mask`s. Dans le cas de la résolution d'équations, un `BiMask` est une égalité entre les deux `Mask`s qui le composent.
 
 > En résumé, la ligne x + 3 = 2x se code comme ceci : 
 ```java
