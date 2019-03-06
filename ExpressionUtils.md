@@ -13,4 +13,4 @@ Voici les différentes fonctions qu'elle possède :
     - Exemple 2 : 3*(12^4+5), i=1 -> (12^4+5)
 
 - `toNumericValue` prend un monôme sous forme de `String` en paramètre, et renvoie également sous forme de `String` la valeur numérique du monôme. La raison pour laquelle la fonction renvoie un `String` et non un `float` est que la méthode peut renvoyer une fraction, qu'elle laissera sous la forme `a/b`.
-    - Exemple : 3x/4 -> 3/4
+    - Exemple : 3x^5/4 -> 3/4
