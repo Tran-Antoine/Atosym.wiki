@@ -10,7 +10,7 @@
         * [MathUtils](https://github.com/Askigh/Mask/wiki/MathUtils)
 ***
 
-- :us:
+- :us: _(not written yet)_
     * [Getting started]()
     * [Reduce / Expand an expression]()
     * [Solve a system of equations]()
