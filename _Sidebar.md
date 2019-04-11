@@ -11,7 +11,7 @@
 ***
 
 - :us:
-    * [Getting started]()
+    * [Getting started](https://github.com/Askigh/Mask-algebra/wiki/Getting-started)
     * [Reduce / Expand an expression]()
     * [Solve a system of equations]()
     * [Differentiate a polynomial expression]()
