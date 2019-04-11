@@ -13,7 +13,7 @@ WARNING - The wiki is only valid if you are using the version 1.2 or below. The 
 ***
 
 - :us: _(not written yet)_
-    * [Getting started]()
+    * [Getting started](https://github.com/Askigh/Mask-algebra/wiki/Getting-started)
     * [Reduce / Expand an expression]()
     * [Solve a system of equations]()
     * [Differentiate a polynomial expression]()
