@@ -8,10 +8,10 @@ This is quite an early project, however, some nice features are already availabl
 
 - The Operation system
 - The Structure system
-- The Affection system
+- The Alteration system
 <br/><br/>
 ***
-As its title suggest, the operation system takes care of the different calculations you can perform involving a **single** mathematical expression (+ potential extra data). The operations handled by the library are the following:
+As its title suggests, the operation system takes care of the different calculations you can perform involving a **single** mathematical expression (+ potential extra data). The operations handled by the library are the following:
 
 - Expression **reduction**
     - _Extra data : None_
@@ -31,7 +31,7 @@ It handles:
     - _Extra data: None_
 - Other features unavailable for the moment
 ***
-Eventually, the affection system takes care of **two principal actions** : 
+Eventually, the alteration system takes care of **two principal actions** : 
 1. Input / Output modification
 2. Calculation canceling
 
