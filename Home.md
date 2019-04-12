@@ -12,7 +12,7 @@ WARNING - The French wiki is only valid if you are using version 1.2 or below. T
         * [MathUtils](https://github.com/Askigh/Mask/wiki/MathUtils)
 ***
 
-- :us: _(not written yet)_
+- :us: _(in development)_
     * [Getting started](https://github.com/Askigh/Mask-algebra/wiki/Getting-started)
     * [Reduce / Expand an expression]()
     * [Solve a system of equations]()
