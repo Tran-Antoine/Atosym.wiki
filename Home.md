@@ -1,4 +1,4 @@
-WARNING - The wiki is only valid if you are using the version 1.2 or below. The master branch is not compatible anymore with it. See `new_operation_system` PR for further information
+WARNING - The French wiki is only valid if you are using version 1.2 or below. The master branch is not compatible anymore with it. See `new_operation_system` PR for further information
 
 - :fr:
     * [Débuter](https://github.com/Askigh/Mask/wiki/Débuter)
