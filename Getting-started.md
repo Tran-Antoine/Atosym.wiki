@@ -1,4 +1,4 @@
-Mask-algebra is a free open-source library that allows numeric/algebraic expressions treatment.
+Mask-algebra is a free, cross-platform, open-source and user-friendly library that allows numeric/algebraic expressions treatment. 
 
 ***
 
