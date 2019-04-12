@@ -13,13 +13,13 @@ This is quite an early project, however, some nice features are already availabl
 ***
 As its title suggest, the operation system takes care of the different calculations you can perform involving a **single** mathematical expression (+ potential extra data). The operations handled by the library are the following:
 
-- Expression reduction
+- Expression **reduction**
     - _Extra data : None_
-- Expression expansion
+- Expression **expansion**
     - _Extra data : None_
-- Derivative calculation
+- **Derivative** calculation
     - _Extra data: The unknown of the function_
-- Image of function calculation
+- **Image of function** calculation
     - _Extra data: Mapped unknown and values_
 ***
 On the other hand, the structure system handles the calculations implying **several expression** (+ potential extra data).
@@ -43,6 +43,11 @@ After performing binary operations (+-*/^), the result may have too many signifi
 
 - Angles unit conversion: degrees-radians-gradients (input)
 
-By default, the trigonometric operation are performes assuming the angles are given in radians. If chosen, the affect will convert (if possible) the angle value found to radians.
+By default, the trigonometric operations are performed assuming the angles are given in radians. If chosen, the effect will convert (if possible) the angle value found to radians.
 ***
-The canceling system, as its name suggests, checks whether an input (before a calculation) cannot (or does not need) to be calculated. It might be extremely helpful if ...
+The canceling system, as its name suggests, checks whether an input (before a calculation) cannot (or does not need) to be calculated. It might be extremely helpful if some results do not need to be expanded or reduced the most. For instance, it can choose whether the division `5/3` must be performed, or if it should remain in its actual state since it is an irreducible fraction. The different canceling possibilities are the following:
+
+- Numeric exponents expansion limit
+
+It decides what the maximal exponent is before canceling the pow calculation. If set to 3 for instance,
+`(x+y)^3` will be expanded as `x^3 + 3x^2y + 3xy^2 + y^3`, whereas `(x+y)^4` will remain `(x+y)^4`
