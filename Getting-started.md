@@ -2,7 +2,7 @@ Mask-algebra is a free, cross-platform, open-source and user-friendly library th
 
 ***
 
-**It is based on three main systems:** 
+**The core of the API is based on three main systems:** 
 
 - The Operation system
 - The Structure system
@@ -31,4 +31,16 @@ It handles:
 ***
 Eventually, the affection system takes care of **two principal actions** : 
 1. Input / Output modification
-2. Calculation cancelling
+2. Calculation canceling
+
+These actions allow the user to define calculation options through the different steps of an operation. The IO modification system formats the different inputs (before a calculation) and outputs (after a calculation) provided. The following modifications can be applied:
+
+- Significant digits amount (output)
+
+After performing binary operations (+-*/^), the result may have too many significant digits. This affection will reduce the result if that is the case. The value of the maximum allowed digits can be changed at runtime. 
+
+- Angles unit conversion: degrees-radians-gradients (input)
+
+By default, the trigonometric operation are performes assuming the angles are given in radians. If chosen, the affect will convert (if possible) the angle value found to radians.
+***
+The canceling system, as its name suggests, checks whether an input (before a calculation) cannot (or does not need) to be calculated. It might be extremely helpful if ...
