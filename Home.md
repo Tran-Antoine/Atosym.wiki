@@ -1,4 +1,4 @@
-- :us: _(in development)_
+- :us: 
     * [Getting started](https://github.com/Askigh/Mask-algebra/wiki/Getting-started)
     * [Reduce / Expand an expression]()
     * [Solve a system of equations]()
