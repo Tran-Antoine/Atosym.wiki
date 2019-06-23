@@ -1,3 +1,12 @@
+- :us: _(in development)_
+    * [Getting started](https://github.com/Askigh/Mask-algebra/wiki/Getting-started)
+    * [Reduce / Expand an expression]()
+    * [Solve a system of equations]()
+    * [Differentiate a polynomial expression]()
+    * [Alterations](https://github.com/Tran-Antoine/Mask-algebra/wiki/Alterations)
+
+***
+
 WARNING - The French wiki is only valid if you are using version 1.2 or below. The master branch is not compatible anymore with it. See `new_operation_system` PR for further information
 
 - :fr:
@@ -10,11 +19,3 @@ WARNING - The French wiki is only valid if you are using version 1.2 or below. T
     * Autres
         * [ExpressionUtils](https://github.com/Askigh/Mask/wiki/ExpressionUtils)
         * [MathUtils](https://github.com/Askigh/Mask/wiki/MathUtils)
-***
-
-- :us: _(in development)_
-    * [Getting started](https://github.com/Askigh/Mask-algebra/wiki/Getting-started)
-    * [Reduce / Expand an expression]()
-    * [Solve a system of equations]()
-    * [Differentiate a polynomial expression]()
-    * [Alterations](https://github.com/Tran-Antoine/Mask-algebra/wiki/Alterations)
