@@ -33,5 +33,10 @@ Eventually, the alteration system takes care of two principal actions :
     2. Calculation canceling
 
 These actions allow the user to define calculation options through the different steps of an operation. <br>
-See [Alterations](https://github.com/Tran-Antoine/Mask-algebra/wiki/Alterations) for further information
+See [Alterations](https://github.com/Tran-Antoine/Mask-algebra/wiki/Alterations) for further information. 
+
+***
+
+Now that you theoretically know how Mask-algebra operates, it is time to jump into real code! <br>
+The [MaskOperator]() page is a great place to start.
 
