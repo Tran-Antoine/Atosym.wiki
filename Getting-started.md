@@ -37,6 +37,6 @@ See [Alterations](https://github.com/Tran-Antoine/Mask-algebra/wiki/Alterations)
 
 ***
 
-Now that you theoretically know how Mask-algebra operates, it is time to jump into real code! <br>
-The [MaskOperator]() page is a great place to start.
+**Now that you theoretically know how Mask-algebra operates, it is time to jump into real code! <br>
+The [MaskOperator]() page is a great place to start.**
 
