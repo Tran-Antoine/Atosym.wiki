@@ -22,8 +22,12 @@ As its title suggests, the operation system takes care of the different calculat
 * Image of function calculation
     * _Extra data: Mapped unknown and values_
 
+***
+
 On the other hand, the structure system handles the calculations implying several expression (+ potential extra data). <br>
-Unfortunately, there is no feature from this system available yet. Equations and compositions of functions will be added in the future. <br> <br>
+Unfortunately, there is no feature from this system available yet. Equations and compositions of functions will be added in the future. 
+
+***
 
 Eventually, the alteration system takes care of two principal actions :
 
