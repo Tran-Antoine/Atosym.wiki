@@ -17,3 +17,4 @@ WARNING - The French wiki is only valid if you are using version 1.2 or below. T
     * [Reduce / Expand an expression]()
     * [Solve a system of equations]()
     * [Differentiate a polynomial expression]()
+    * [Alterations](https://github.com/Tran-Antoine/Mask-algebra/wiki/Alterations)
