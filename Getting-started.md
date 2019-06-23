@@ -12,3 +12,16 @@ This is quite an early project, however, some nice features are already availabl
 <br/><br/>
 ***
 As its title suggests, the operation system takes care of the different calculations you can perform involving a **single** mathematical expression (+ potential extra data). The operations handled by the library are the following:
+
+* Expression reduction
+    * Extra data : None
+* Expression expansion
+    * Extra data : None
+* Derivative calculation
+    * Extra data: The unknown of the function
+* Image of function calculation
+    * Extra data: Mapped unknown and values
+
+On the other hand, the structure system handles the calculations implying several expression (+ potential extra data). <br>
+Unfortunately, there is no feature from this system available yet. Equations and compositions of functions will be added in the future.
+
