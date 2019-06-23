@@ -6,6 +6,7 @@
     * [Alterations](https://github.com/Tran-Antoine/Mask-algebra/wiki/Alterations)
 
 ***
+
 - :fr:
     * [Débuter](https://github.com/Askigh/Mask/wiki/Débuter)
     * [Réduire / Développer une expression](https://github.com/Askigh/Mask/wiki/Réduire-%5C-Développer-une-expression)
