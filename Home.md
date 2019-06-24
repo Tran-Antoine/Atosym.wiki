@@ -7,7 +7,7 @@ General warning : due to troubles uploading the javadoc, the documentation found
 
 ***
 
-Attention : le wiki français n'est plus à jour depuis la version 1.2 de la librairie. Il sera refait dans le futur.
+Attention : le wiki français n'est plus à jour depuis la version 1.2 de la librairie. Il sera refait prochainement.
 
 - :fr:
     * [Débuter](https://github.com/Askigh/Mask/wiki/Débuter)
