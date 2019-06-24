@@ -1,5 +1,6 @@
 - :us:
     * [Getting started](https://github.com/Askigh/Mask-algebra/wiki/Getting-started)
+    * [MaskOperator](https://github.com/Tran-Antoine/Mask-algebra/wiki/MaskOperator)
     * [Reduce / Expand an expression]()
     * [Differentiate a polynomial expression]()
     * [Alterations](https://github.com/Tran-Antoine/Mask-algebra/wiki/Alterations)
