@@ -1,7 +1,8 @@
 General warning : due to troubles uploading the javadoc, the documentation foundable on the website of the repo might not be up to date. In this case, please refer to the documentation directly written in the code. <br> <br>
 - :us: 
     * [Getting started](https://github.com/Askigh/Mask-algebra/wiki/Getting-started)
-    * [MaskOperator](https://github.com/Tran-Antoine/Mask-algebra/wiki/MaskOperator)
+    * [Expression parsing](https://github.com/Tran-Antoine/Mask-algebra/wiki/Expression-parsing)
+    * [Defining calculation environments](https://github.com/Tran-Antoine/Mask-algebra/wiki/Defining-calculation-environments)
     * [Reduce / Expand an expression]()
     * [Solve a system of equations]()
     * [Differentiate a polynomial expression]()
