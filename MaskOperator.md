@@ -1,5 +1,5 @@
 Now that you know how the library is organized, you might find useful to be able to use it. <br>
-As you already know, Mask-algebra has several features regarding expression parsing. Each of them (simplifcation, differentiation, etc) correspond to a different `MaskOperator`. 
+As you already know, Mask-algebra has several features regarding expression parsing. Each of them (simplifcation, differentiation, etc) corresponds to a different `MaskOperator`. 
 ***
 A MaskOperator handles several things : 
 <br>
