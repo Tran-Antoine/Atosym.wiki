@@ -3,9 +3,6 @@ General warning : due to troubles uploading the javadoc, the documentation found
     * [Getting started](https://github.com/Askigh/Mask-algebra/wiki/Getting-started)
     * [Expression parsing](https://github.com/Tran-Antoine/Mask-algebra/wiki/Expression-parsing)
     * [Defining calculation environments](https://github.com/Tran-Antoine/Mask-algebra/wiki/Defining-calculation-environments)
-    * [Reduce / Expand an expression]()
-    * [Solve a system of equations]()
-    * [Differentiate a polynomial expression]()
     * [Alterations](https://github.com/Tran-Antoine/Mask-algebra/wiki/Alterations)
 
 ***
