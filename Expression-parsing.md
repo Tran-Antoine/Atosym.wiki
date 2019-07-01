@@ -34,8 +34,8 @@ public class OperatorTester {
         Mask out = new Mask();
 
         String result = handler
-      .compute(MaskSimplifier.class, in, out, null)
-      .asExpression();
+            .compute(MaskSimplifier.class, in, out, null)
+            .asExpression();
 
         System.out.println(result);
         System.out.println(out.getExpression());
