@@ -31,7 +31,19 @@ public class OperatorTester {
 
         MaskOperatorHandler handler = MaskOperatorHandler.DEFAULT;
         Mask in = new Mask("(a+b)^2");
-        Mask out =
+        Mask out = new Mask();
+
+        String result = handler
+      .compute(MaskSimplifier.class, in, out, null)
+      .asExpression();
+
+        System.out.println(result);
+        System.out.println(out.getExpression());
     }
 }
+```
+Output :
+```
+a^2 + b^2 + 2ab
+a^2 + b^2 + 2ab
 ```
