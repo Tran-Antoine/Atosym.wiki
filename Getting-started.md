@@ -1,6 +1,7 @@
 # Mask-algebra
 <br>
-Mask-algebra is a free, cross-platform, open-source, flexible and user-friendly library that allows numeric/algebraic expressions parsing. Most of the features rely on the binary tree algorithm, a procedure that consists of splitting an expression into different branches so that one problem can be divided and treated more easily. 
+Mask-algebra is an open-source, flexible and user-friendly library that is designed for numeric/algebraic expressions parsing. Being written in Java, it also makes it cross-platform. <br>
+Every string input is organized through the binary tree algorithm (which will be replaced by a more suitable AST in the future), a procedure that consists of splitting an expression into different branches so that one problem can be divided and treated more easily. 
 
 ***
 To better understand how Mask-algebra works, you should know about what it is made of. <br> <br>
