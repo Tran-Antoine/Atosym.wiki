@@ -3,7 +3,7 @@ As you already know, Mask-algebra has several features regarding expression pars
 ***
 A MaskOperator handles several things : 
 <br>
-* An `input`, being the initial expression the operator but base itself on
+* An `input`, being the initial expression the operator must base itself on
 * A `container`, being where the operator will store the result after computing it
 * `Extra data`, not related neither to the input nor to the container, but necessary to compute the result
 * A `boolean`, defining whether after computing a result, it should be used as the default `input` for the next calculation. Note that regardless of the value of the boolean, the user will still be able to choose an `input `and a `container`. This parameter serves only when no `input` is given.
