@@ -1,3 +1,5 @@
+# Mask-algebra
+<br><br>
 Mask-algebra is a free, cross-platform, open-source, flexible and user-friendly library that allows numeric/algebraic expressions parsing. Most of the features rely on the binary tree algorithm, a procedure that consists of splitting an expression into different branches so that one problem can be divided and treated more easily. 
 
 ***
@@ -38,5 +40,4 @@ See [Alterations](https://github.com/Tran-Antoine/Mask-algebra/wiki/Alterations)
 ***
 
 **Now that you theoretically know how Mask-algebra operates, it is time to jump into real code! <br>
-The [MaskOperator](https://github.com/Tran-Antoine/Mask-algebra/wiki/MaskOperator) page is a great place to start.**
-
+The [Expression parsing](https://github.com/Tran-Antoine/Mask-algebra/wiki/Expression-parsing) page is a great place to start.**
