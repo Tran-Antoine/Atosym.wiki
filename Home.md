@@ -1,4 +1,4 @@
-General warning : due to troubles uploading the javadoc, the documentation foundable on the website of the repository might not be up to date. In this case, please refer to the documentation directly written in the code. <br> <br>
+General warning : due to troubles uploading the javadoc, the documentation findable on the website of the repository might not be up to date. In this case, please refer to the documentation directly written in the code. <br> <br>
 - :us: 
     * [Getting started](https://github.com/Askigh/Mask-algebra/wiki/Getting-started)
     * [Expression parsing](https://github.com/Tran-Antoine/Mask-algebra/wiki/Expression-parsing)
