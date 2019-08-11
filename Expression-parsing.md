@@ -1,5 +1,5 @@
-Now that you know how the library is organized, you might find useful to be able to use it. <br>
-As you already know, Mask-algebra has several features regarding expression parsing. Each of them (simplifcation, differentiation, etc) corresponds to a different `MaskOperator`. 
+Now that you know how the library is organized, you *might* find useful to be able to use it. <br>
+As you already know, Atosym has several features regarding expression parsing. Each of them (simplification, differentiation, etc) corresponds to a different `MaskOperator`. 
 ***
 A MaskOperator handles several things : 
 <br>
@@ -9,7 +9,7 @@ A MaskOperator handles several things :
 ***
 Inputs and containers are defined by a class called [Mask](https://tran-antoine.github.io/Mask-algebra/javadoc/index.html?net/akami/mask/core/Mask.html)s. A Mask is a simple mutable object wrapping a String, belonging to a context. For further information about contexts, see [Defining a calculation environment](https://github.com/Tran-Antoine/Mask-algebra/wiki/Defining-calculation-environment).
 ***
-It is not recommanded to parse expressions using the operators directly. Instead, you should use a `MaskOperatorHandler`. It is the manager class handling different operators with extra features :
+It is not recommended to parse expressions using the operators directly. Instead, you should use a `MaskOperatorHandler`. MaskOperatorHandler is the manager class for the different operators, containing extra features :
 
 * A `compute()` method requiring an operator type. It will look through the different operators to retrieve the matching one. <br>
 It also provides an optional `Consumer<Mask>` parameter than performs the defined action to the container, after reloading it. 
